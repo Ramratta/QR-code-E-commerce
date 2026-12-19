@@ -10,7 +10,7 @@ function App() {
     const fetchQRCode = async () => {
       try {
         const response = await axios.get(
-          "http://localhost:5000/api/qr/generate",
+          "https://qr-code-e-commerce-oag3.onrender.com/api/qr/generate",
         );
 
         setQrCode(response.data.qrCode);
