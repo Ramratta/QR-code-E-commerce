@@ -1,0 +1,122 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 15px;
+}
+
+.qr-card {
+  width: 100%;
+  max-width: 550px;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.qr-card h1 {
+  font-size: 28px;
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #2563eb;
+}
+
+.save-btn,
+.generate-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.save-btn {
+  background: #2563eb;
+}
+
+.generate-btn {
+  background: #0f766e;
+}
+
+.save-btn:hover {
+  background: #1d4ed8;
+}
+
+.generate-btn:hover {
+  background: #115e59;
+}
+
+.status-message {
+  margin: 15px 0;
+  font-size: 14px;
+  color: #334155;
+}
+
+.qr-display {
+  min-height: 220px;
+  border: 2px dashed #cbd5e1;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 15px;
+  padding: 20px;
+  color: #64748b;
+  text-align: center;
+  font-size: 14px;
+}
+
+.qr-display img {
+  width: 220px;
+  height: 220px;
+  object-fit: contain;
+}
+
+@media (max-width: 480px) {
+  .qr-card {
+    padding: 25px 20px;
+  }
+
+  .qr-card h1 {
+    font-size: 23px;
+  }
+}
